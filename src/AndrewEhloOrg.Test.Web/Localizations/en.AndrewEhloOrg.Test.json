@@ -1,0 +1,24 @@
+{
+  "Test": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test:access": "Open Test menu",
+    "test:create": "Create Test related data",
+    "test:read": "View Test related data",
+    "test:update": "Update Test related data",
+    "test:delete": "Delete Test related data"
+  },
+  "settings": {
+    "Test": {
+      "Enabled": {
+        "title": "Test Enabled",
+        "description": "Test Enabled setting"
+      }
+    }
+  }
+}
